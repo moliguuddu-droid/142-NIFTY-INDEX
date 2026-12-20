@@ -1,0 +1,8 @@
+{
+  "appId": "com.nifty.index142",
+  "appName": "142 NIFTY INDEX",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
